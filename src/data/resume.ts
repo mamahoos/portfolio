@@ -47,7 +47,7 @@ export const resume = {
    * Experience until they are ready to split.
    */
   summary:
-    "Five years designing and building systems — software, Linux, and infrastructure — through independent work, public projects, and professional roles. Platform engineering is the current form of that work, not the beginning.",
+    "DevOps Engineer focused on building and operating reliable infrastructure. Experienced in Linux, containerization, CI/CD, automation, and observability, with a strong foundation in software and systems engineering.",
   /**
    * HTML /resume only. A path so a human sees backend roots without a
    * second Experience block, labeled as origin not current stack. Do
